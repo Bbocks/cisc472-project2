@@ -1,0 +1,35 @@
+version: "3.8"
+services:
+  broken_access_control:
+    build: ./broken_access_control
+    ports:
+      - "8001:80"
+
+  injection:
+    build: ./injection
+    ports:
+      - "8002:8002"
+
+  crypto_failures:
+    build: ./crypto_failures
+    ports:
+      - "8003:8003"
+
+  security_misconfig:
+    build: ./security_misconfig
+    ports:
+      - "8004:8004"
+
+  supply_chain:
+    build: ./supply_chain
+    ports:
+      - "8005:8005"
+    environment:
+      - FLAG=FLAG{SUPPLY_CHAIN_ATTACKS_ARE_REAL}
+
+  logging_exception:
+    build: ./logging_exception
+    ports:
+      - "8006:8006"
+    environment:
+      - NODE_ENV=development

@@ -1,0 +1,5 @@
+<?php
+// backup config
+$DB_PASS='notused';
+$FLAG='FLAG{PATCH_YOUR_CONFIG}';
+?>

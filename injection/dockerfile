@@ -1,0 +1,7 @@
+FROM node:18
+WORKDIR /app
+COPY package.json package.json
+RUN npm install --no-audit --no-fund
+COPY . /app
+EXPOSE 8002
+CMD ["node", "index.js"]

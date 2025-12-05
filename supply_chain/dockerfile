@@ -1,0 +1,8 @@
+FROM node:18
+WORKDIR /app
+COPY package.json package.json
+COPY malicious ./malicious
+RUN npm install --no-audit --no-fund
+COPY . /app
+EXPOSE 8005
+CMD ["node", "index.js"]
