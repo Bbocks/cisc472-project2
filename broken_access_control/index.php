@@ -11,10 +11,6 @@ $profile = isset($profiles[$id]) ? $profiles[$id] : null;
 ?>
 <html><body>
 <h2>Profile Viewer</h2>
-<form method="GET">
-User id: <input name="id" value="<?php echo htmlspecialchars($id); ?>" />
-<input type="submit" value="View" />
-</form>
 <?php if ($profile): ?>
   <p>Name: <?php echo $profile['name']; ?></p>
   <p>Role: <?php echo $profile['role']; ?></p>
